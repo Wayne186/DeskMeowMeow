@@ -1,0 +1,6 @@
+[
+  { "op": "spring", "bone": "tail_01", "kick": -160 },
+  { "op": "spring", "bone": "tail_02", "kick": -120 },
+  { "op": "spring", "bone": "tail_03", "kick": -90 },
+  { "op": "wait", "dur": 0.8 }
+]

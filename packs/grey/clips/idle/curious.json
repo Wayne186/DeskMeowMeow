@@ -1,0 +1,9 @@
+[
+  { "op": "rotate", "bone": "head", "to": -12, "dur": 0.5, "ease": "outBack" },
+  { "op": "rotate", "bone": "ear_l", "to": -10, "dur": 0.3 },
+  { "op": "rotate", "bone": "ear_r", "to": 4, "dur": 0.3 },
+  { "op": "wait", "dur": 1.2 },
+  { "op": "rotate", "bone": "head", "to": 0, "dur": 0.5 },
+  { "op": "rotate", "bone": "ear_l", "to": 0, "dur": 0.4 },
+  { "op": "rotate", "bone": "ear_r", "to": 0, "dur": 0.4 }
+]

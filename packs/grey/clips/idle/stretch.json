@@ -1,0 +1,9 @@
+[
+  { "op": "scale", "bone": "body", "to": 1.05, "dur": 0.7, "ease": "outBack" },
+  { "op": "move", "bone": "head", "to": [0, -6], "dur": 0.7, "ease": "out" },
+  { "op": "rotate", "bone": "head", "to": 6, "dur": 0.7 },
+  { "op": "wait", "dur": 0.9 },
+  { "op": "scale", "bone": "body", "to": 1, "dur": 0.6, "ease": "inOut" },
+  { "op": "move", "bone": "head", "to": [0, 0], "dur": 0.6 },
+  { "op": "rotate", "bone": "head", "to": 0, "dur": 0.6 }
+]

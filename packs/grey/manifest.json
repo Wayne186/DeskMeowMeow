@@ -1,0 +1,106 @@
+{
+  "apiVersion": 1,
+  "id": "grey",
+  "name": "灰灰（占位猫）",
+  "author": "yuandandan",
+  "version": "0.1.0",
+  "canvas": {
+    "w": 420,
+    "h": 440
+  },
+  "layers": [
+    {
+      "name": "shadow",
+      "file": "art/shadow.png",
+      "parent": null,
+      "static": true
+    },
+    {
+      "name": "tail_03",
+      "file": "art/tail_03.png",
+      "parent": "tail_02",
+      "z": 1
+    },
+    {
+      "name": "tail_02",
+      "file": "art/tail_02.png",
+      "parent": "tail_01",
+      "z": 2
+    },
+    {
+      "name": "tail_01",
+      "file": "art/tail_01.png",
+      "parent": "body",
+      "z": 3
+    },
+    {
+      "name": "body",
+      "file": "art/body.png",
+      "parent": null,
+      "z": 4
+    },
+    {
+      "name": "paw_fl",
+      "file": "art/paw_fl.png",
+      "parent": "body",
+      "z": 5
+    },
+    {
+      "name": "paw_fr",
+      "file": "art/paw_fr.png",
+      "parent": "body",
+      "z": 6
+    },
+    {
+      "name": "head",
+      "file": "art/head.png",
+      "parent": "body",
+      "z": 7
+    },
+    {
+      "name": "ear_l",
+      "file": "art/ear_l.png",
+      "parent": "head",
+      "z": 8
+    },
+    {
+      "name": "ear_r",
+      "file": "art/ear_r.png",
+      "parent": "head",
+      "z": 9
+    },
+    {
+      "name": "eye_l",
+      "file": "art/eye_l_open.png",
+      "parent": "head",
+      "z": 10
+    },
+    {
+      "name": "eye_r",
+      "file": "art/eye_r_open.png",
+      "parent": "head",
+      "z": 11
+    },
+    {
+      "name": "mouth",
+      "file": "art/mouth_idle.png",
+      "parent": "head",
+      "z": 12
+    }
+  ],
+  "slots": {
+    "eye_l": {
+      "open": "art/eye_l_open.png",
+      "closed": "art/eye_l_closed.png"
+    },
+    "eye_r": {
+      "open": "art/eye_r_open.png",
+      "closed": "art/eye_r_closed.png"
+    },
+    "mouth": {
+      "idle": "art/mouth_idle.png",
+      "open": "art/mouth_open.png"
+    }
+  },
+  "permissions": []
+}

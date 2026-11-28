@@ -1,0 +1,11 @@
+[
+  { "op": "rotate", "bone": "head", "to": -10, "dur": 0.55, "ease": "out" },
+  { "op": "swap", "slot": "mouth", "to": "open", "dur": 0.1 },
+  { "op": "rotate", "bone": "ear_l", "to": -16, "dur": 0.5 },
+  { "op": "rotate", "bone": "ear_r", "to": 16, "dur": 0.5 },
+  { "op": "wait", "dur": 1.4 },
+  { "op": "swap", "slot": "mouth", "to": "idle", "dur": 0.12 },
+  { "op": "rotate", "bone": "head", "to": 0, "dur": 0.5 },
+  { "op": "rotate", "bone": "ear_l", "to": 0, "dur": 0.4 },
+  { "op": "rotate", "bone": "ear_r", "to": 0, "dur": 0.4 }
+]

@@ -1,0 +1,6 @@
+[
+  { "op": "rotate", "bone": "ear_l", "to": -14, "dur": 0.1, "ease": "out" },
+  { "op": "spring", "bone": "ear_l", "kick": 220 },
+  { "op": "rotate", "bone": "head", "to": -2, "dur": 0.25, "ease": "inOut" },
+  { "op": "wait", "dur": 0.5 }
+]

@@ -1,0 +1,9 @@
+[
+  { "op": "look", "at": "left", "dur": 0.6 },
+  { "op": "wait", "dur": 0.8 },
+  { "op": "look", "at": "right", "dur": 0.7 },
+  { "op": "wait", "dur": 0.9 },
+  { "op": "look", "at": "up", "dur": 0.5 },
+  { "op": "wait", "dur": 0.4 },
+  { "op": "look", "at": "front", "dur": 0.4 }
+]

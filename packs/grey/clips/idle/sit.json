@@ -1,0 +1,6 @@
+[
+  { "op": "rotate", "bone": "head", "to": -5, "dur": 0.9, "ease": "outBack" },
+  { "op": "wait", "dur": 1.1 },
+  { "op": "rotate", "bone": "head", "to": 3, "dur": 0.8, "ease": "inOut" },
+  { "op": "wait", "dur": 0.6 }
+]
