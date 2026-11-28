@@ -1,0 +1,16 @@
+{
+  "name": "deskmeowmeow",
+  "private": true,
+  "version": "0.1.0",
+  "type": "module",
+  "description": "DeskMeowMeow (桌喵喵) — a lightweight content-pack driven desktop pet for macOS / Windows / Linux",
+  "scripts": {
+    "dev": "vite",
+    "build": "tsc --noEmit && vite build",
+    "preview": "vite preview --port 4400 --strictPort"
+  },
+  "devDependencies": {
+    "typescript": "^5.7.2",
+    "vite": "^6.0.7"
+  }
+}
