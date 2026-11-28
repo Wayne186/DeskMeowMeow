@@ -1,0 +1,17 @@
+# dependencies
+node_modules/
+.npm-cache/
+
+# build output
+dist/
+dist-web/
+src-tauri/target/
+
+# local screenshots / scratch
+shots/
+*.log
+.DS_Store
+
+# editor
+.vscode/
+.idea/
